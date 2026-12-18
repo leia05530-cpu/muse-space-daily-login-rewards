@@ -1,0 +1,8 @@
+{
+  "description": "登录奖励主页：每日签到奖励换装券、体重家计心情记录。",
+  "entry": "client/dist/index.html",
+  "name": "每日登录奖励主页",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "daily-login-rewards"
+}

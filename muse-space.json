@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "每日登录奖励主页",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "签到",
+    "换装",
+    "生活记录"
+  ],
+  "summary": "每日签到领金币换装券，体重家计心情一处记",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
